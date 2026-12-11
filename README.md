@@ -36,8 +36,8 @@ Evaluates color preservation by measuring H/S distance between enhanced outputs 
 
 | Method | H-distance (Mean) | H-distance (Std) | S-distance (Mean) | S-distance (Std) |
 |--------|-------------------|------------------|-------------------|------------------|
-| Zero-DCE++ (baseline) | 13.4390 | 11.3350 | 23.6122 | 9.9275 |
-| Zero-DCE++ + HSVPreserve | **0.4920** | **0.2159** | **0.9543** | **0.3777** |
+| Zero-DCE++ (baseline) | **13.4390** | **0.4920** | **23.6122** | **0.9543** |
+| Zero-DCE++ + HSVPreserve | 11.3350 | 0.2159 | 9.9275 | 0.3777 |
 
 ## Visual Comparison
 
